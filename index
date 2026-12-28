@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rclone-svo</title>
+<style>
+body{margin:0;background:#fff;color:#1d2433;font:17px/1.65 system-ui,"Segoe UI",Arial,sans-serif}
+main{max-width:660px;margin:0 auto;padding:56px 20px 72px}
+h1{font-size:32px;line-height:1.2;margin:0 0 12px}h2{font-size:20px;margin:36px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}a{color:#0b57d0}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid #d9dde5;font-size:15px;color:#4b5568}
+</style>
+</head>
+<body>
+<main>
+<h1>rclone-svo</h1>
+<p>Aplikasi internal untuk mengunggah video hasil edit ke Google Drive milik pemiliknya sendiri.</p>
+<h2>Cara kerjanya</h2>
+<p>rclone-svo adalah izin akses Google Drive untuk program <a href="https://rclone.org">rclone</a> yang berjalan di komputer pemilik. Setelah video selesai dirender, rclone mengunggahnya ke folder kerja di Google Drive dan memeriksa bahwa file yang terkirim sama dengan aslinya.</p>
+<h2>Siapa yang memakainya</h2>
+<p>Hanya pemilik aplikasi. Aplikasi ini tidak ditawarkan untuk umum dan tidak menerima pendaftaran pengguna.</p>
+<h2>Akses yang diminta</h2>
+<p>Aplikasi meminta akses ke Google Drive untuk membuat folder, mengunggah video, mengganti video dengan versi revisi, dan membaca daftar file. Penjelasan lengkapnya ada di <a href="privasi.html">Kebijakan Privasi</a>.</p>
+<footer><a href="privasi.html">Kebijakan Privasi</a></footer>
+</main>
+</body>
+</html>
